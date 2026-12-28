@@ -33,13 +33,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/vite": "^4.3.5",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "globals": "^17.15.0",
     "tailwindcss": "^4.3.5",
-    "wrangler": "^4.175.0"
+    "wrangler": "^4.176.0"
   },
   "overrides": {
     "css-what": "^8.1.0",
